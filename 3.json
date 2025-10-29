@@ -1,0 +1,88 @@
+{
+  "order_uid": "z0x9c8v7b6n5m4test3",
+  "track_number": "WBILMTESTTRACK003",
+  "entry": "WBIL",
+  "delivery": {
+    "name": "Elena Smirnova",
+    "phone": "+79371238901",
+    "zip": "620014",
+    "city": "Ekaterinburg",
+    "address": "Malysheva 50",
+    "region": "Ural",
+    "email": "elena.smirnova@example.com"
+  },
+  "payment": {
+    "transaction": "z0x9c8v7b6n5m4test3",
+    "request_id": "",
+    "currency": "RUB",
+    "provider": "wbpay",
+    "amount": 3720,
+    "payment_dt": 1728624000,
+    "bank": "vtb",
+    "delivery_cost": 400,
+    "goods_total": 3320,
+    "custom_fee": 0
+  },
+  "items": [
+    {
+      "chrt_id": 33445566,
+      "track_number": "WBILMTESTTRACK003",
+      "price": 1800,
+      "rid": "a1s2d3f4g5h6j7test3",
+      "name": "Perfume Floral",
+      "sale": 20,
+      "size": "0",
+      "total_price": 1440,
+      "nm_id": 6677889,
+      "brand": "Chanel",
+      "status": 202
+    },
+    {
+      "chrt_id": 33445567,
+      "track_number": "WBILMTESTTRACK003",
+      "price": 1100,
+      "rid": "z9x8c7v6b5n4m3test3",
+      "name": "Eye Shadow Palette",
+      "sale": 15,
+      "size": "0",
+      "total_price": 935,
+      "nm_id": 6677890,
+      "brand": "Urban Decay",
+      "status": 202
+    },
+    {
+      "chrt_id": 33445568,
+      "track_number": "WBILMTESTTRACK003",
+      "price": 1200,
+      "rid": "q2w3e4r5t6y7u8test3",
+      "name": "Lip Gloss",
+      "sale": 25,
+      "size": "0",
+      "total_price": 900,
+      "nm_id": 6677891,
+      "brand": "Dior",
+      "status": 202
+    },
+    {
+      "chrt_id": 33445569,
+      "track_number": "WBILMTESTTRACK003",
+      "price": 600,
+      "rid": "p0o9i8u7y6t5r4test3",
+      "name": "Makeup Brush Set",
+      "sale": 25,
+      "size": "0",
+      "total_price": 450,
+      "nm_id": 6677892,
+      "brand": "Real Techniques",
+      "status": 202
+    }
+  ],
+  "locale": "ru",
+  "internal_signature": "",
+  "customer_id": "cust_003",
+  "delivery_service": "dpd",
+  "shardkey": "3",
+  "sm_id": 103,
+  "date_created": "2024-10-11T08:30:00Z",
+  "oof_shard": "1"
+}

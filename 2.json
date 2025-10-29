@@ -1,0 +1,62 @@
+{
+  "order_uid": "f9e8d7c6b5a49382test2",
+  "track_number": "WBILMTESTTRACK002",
+  "entry": "WBIL",
+  "delivery": {
+    "name": "Dmitry Petrov",
+    "phone": "+79259876543",
+    "zip": "191186",
+    "city": "Saint Petersburg",
+    "address": "Nevsky Prospekt 25",
+    "region": "Northwest",
+    "email": "d.petrov@example.com"
+  },
+  "payment": {
+    "transaction": "f9e8d7c6b5a49382test2",
+    "request_id": "",
+    "currency": "RUB",
+    "provider": "wbpay",
+    "amount": 1890,
+    "payment_dt": 1728537600,
+    "bank": "tinkoff",
+    "delivery_cost": 250,
+    "goods_total": 1640,
+    "custom_fee": 0
+  },
+  "items": [
+    {
+      "chrt_id": 22334455,
+      "track_number": "WBILMTESTTRACK002",
+      "price": 950,
+      "rid": "k9j8h7g6f5d4s3test2",
+      "name": "Foundation Cream",
+      "sale": 30,
+      "size": "0",
+      "total_price": 665,
+      "nm_id": 5566778,
+      "brand": "MAC",
+      "status": 202
+    },
+    {
+      "chrt_id": 22334456,
+      "track_number": "WBILMTESTTRACK002",
+      "price": 1300,
+      "rid": "q1w2e3r4t5y6u7test2",
+      "name": "Blush Powder",
+      "sale": 25,
+      "size": "0",
+      "total_price": 975,
+      "nm_id": 5566779,
+      "brand": "NARS",
+      "status": 202
+    }
+  ],
+  "locale": "ru",
+  "internal_signature": "",
+  "customer_id": "cust_002",
+  "delivery_service": "boxberry",
+  "shardkey": "7",
+  "sm_id": 102,
+  "date_created": "2024-10-10T12:00:00Z",
+  "oof_shard": "3"
+}

@@ -1,0 +1,75 @@
+{
+  "order_uid": "q1w2e3r4t5y6u7test5",
+  "track_number": "WBILMTESTTRACK005",
+  "entry": "WBIL",
+  "delivery": {
+    "name": "Maria Sokolova",
+    "phone": "+79031234567",
+    "zip": "630000",
+    "city": "Novosibirsk",
+    "address": "Krasny Prospekt 30",
+    "region": "Siberian",
+    "email": "maria.sokolova@example.com"
+  },
+  "payment": {
+    "transaction": "q1w2e3r4t5y6u7test5",
+    "request_id": "",
+    "currency": "RUB",
+    "provider": "wbpay",
+    "amount": 2980,
+    "payment_dt": 1728796800,
+    "bank": "raiffeisen",
+    "delivery_cost": 450,
+    "goods_total": 2530,
+    "custom_fee": 0
+  },
+  "items": [
+    {
+      "chrt_id": 55667788,
+      "track_number": "WBILMTESTTRACK005",
+      "price": 1400,
+      "rid": "i9o8p7l6k5j4h3test5",
+      "name": "Mascara Volume",
+      "sale": 20,
+      "size": "0",
+      "total_price": 1120,
+      "nm_id": 8899001,
+      "brand": "Lancôme",
+      "status": 202
+    },
+    {
+      "chrt_id": 55667789,
+      "track_number": "WBILMTESTTRACK005",
+      "price": 900,
+      "rid": "u1y2t3r4e5w6q7test5",
+      "name": "Lip Liner",
+      "sale": 15,
+      "size": "0",
+      "total_price": 765,
+      "nm_id": 8899002,
+      "brand": "Bobbi Brown",
+      "status": 202
+    },
+    {
+      "chrt_id": 55667790,
+      "track_number": "WBILMTESTTRACK005",
+      "price": 800,
+      "rid": "z8x7c6v5b4n3m2test5",
+      "name": "Brow Gel",
+      "sale": 25,
+      "size": "0",
+      "total_price": 600,
+      "nm_id": 8899003,
+      "brand": "Anastasia Beverly Hills",
+      "status": 202
+    }
+  ],
+  "locale": "ru",
+  "internal_signature": "",
+  "customer_id": "cust_005",
+  "delivery_service": "sdek",
+  "shardkey": "2",
+  "sm_id": 105,
+  "date_created": "2024-10-13T09:20:00Z",
+  "oof_shard": "1"
+}

@@ -1,0 +1,62 @@
+{
+  "order_uid": "k9j8h7g6f5d4s3test4",
+  "track_number": "WBILMTESTTRACK004",
+  "entry": "WBIL",
+  "delivery": {
+    "name": "Sergey Kuznetsov",
+    "phone": "+79502345678",
+    "zip": "344000",
+    "city": "Rostov-on-Don",
+    "address": "Bolshaya Sadovaya 10",
+    "region": "South",
+    "email": "s.kuznetsov@example.com"
+  },
+  "payment": {
+    "transaction": "k9j8h7g6f5d4s3test4",
+    "request_id": "",
+    "currency": "RUB",
+    "provider": "wbpay",
+    "amount": 1520,
+    "payment_dt": 1728710400,
+    "bank": "alpha",
+    "delivery_cost": 350,
+    "goods_total": 1170,
+    "custom_fee": 0
+  },
+  "items": [
+    {
+      "chrt_id": 44556677,
+      "track_number": "WBILMTESTTRACK004",
+      "price": 700,
+      "rid": "l2k3j4h5g6f7d8test4",
+      "name": "Concealer",
+      "sale": 30,
+      "size": "0",
+      "total_price": 490,
+      "nm_id": 7788990,
+      "brand": "NYX",
+      "status": 202
+    },
+    {
+      "chrt_id": 44556678,
+      "track_number": "WBILMTESTTRACK004",
+      "price": 950,
+      "rid": "m9n8b7v6c5x4z3test4",
+      "name": "Highlighter",
+      "sale": 25,
+      "size": "0",
+      "total_price": 712,
+      "nm_id": 7788991,
+      "brand": "Becca",
+      "status": 202
+    }
+  ],
+  "locale": "ru",
+  "internal_signature": "",
+  "customer_id": "cust_004",
+  "delivery_service": "meest",
+  "shardkey": "8",
+  "sm_id": 104,
+  "date_created": "2024-10-12T15:45:00Z",
+  "oof_shard": "4"
+}

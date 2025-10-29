@@ -1,0 +1,75 @@
+{
+  "order_uid": "a1b2c3d4e5f67890test1",
+  "track_number": "WBILMTESTTRACK001",
+  "entry": "WBIL",
+  "delivery": {
+    "name": "Anna Ivanova",
+    "phone": "+79161234567",
+    "zip": "119021",
+    "city": "Moscow",
+    "address": "Leninsky Prospekt 12",
+    "region": "Central",
+    "email": "anna.ivanova@example.com"
+  },
+  "payment": {
+    "transaction": "a1b2c3d4e5f67890test1",
+    "request_id": "",
+    "currency": "RUB",
+    "provider": "wbpay",
+    "amount": 2450,
+    "payment_dt": 1728451200,
+    "bank": "sber",
+    "delivery_cost": 300,
+    "goods_total": 2150,
+    "custom_fee": 0
+  },
+  "items": [
+    {
+      "chrt_id": 11223344,
+      "track_number": "WBILMTESTTRACK001",
+      "price": 1200,
+      "rid": "x9y8z7w6v5u4t3test1",
+      "name": "Lipstick Matte",
+      "sale": 25,
+      "size": "0",
+      "total_price": 900,
+      "nm_id": 4455667,
+      "brand": "L'Oreal Paris",
+      "status": 202
+    },
+    {
+      "chrt_id": 11223345,
+      "track_number": "WBILMTESTTRACK001",
+      "price": 800,
+      "rid": "p0o9i8u7y6t5r4test1",
+      "name": "Eyeliner Black",
+      "sale": 20,
+      "size": "0",
+      "total_price": 640,
+      "nm_id": 4455668,
+      "brand": "Maybelline",
+      "status": 202
+    },
+    {
+      "chrt_id": 11223346,
+      "track_number": "WBILMTESTTRACK001",
+      "price": 750,
+      "rid": "m1n2b3v4c5x6z7test1",
+      "name": "Nail Polish Red",
+      "sale": 15,
+      "size": "0",
+      "total_price": 637,
+      "nm_id": 4455669,
+      "brand": "Essie",
+      "status": 202
+    }
+  ],
+  "locale": "ru",
+  "internal_signature": "",
+  "customer_id": "cust_001",
+  "delivery_service": "cdek",
+  "shardkey": "5",
+  "sm_id": 101,
+  "date_created": "2024-10-09T10:00:00Z",
+  "oof_shard": "2"
+}
